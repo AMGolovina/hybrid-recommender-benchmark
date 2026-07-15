@@ -1,0 +1,9 @@
+huggingface_hub
+polars
+pyarrow
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+seaborn
