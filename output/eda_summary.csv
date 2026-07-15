@@ -1,0 +1,6 @@
+metric,value
+train_rows,2314441.0
+val_rows,66567.0
+train_users,1000.0
+train_items,11100.0
+avg_target,0.06868101153566146
