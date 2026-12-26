@@ -1,0 +1,35 @@
+{
+  "train_rows": 734375,
+  "train_positive": 734088,
+  "users": 500,
+  "items": 10983,
+  "train_nnz": 734088,
+  "validation_rows": 26524,
+  "test_rows": 19227,
+  "validation_positive": 26508,
+  "test_positive": 19207,
+  "validation_catalog_positive": 12170,
+  "test_catalog_positive": 10180,
+  "validation_reachable": 12170,
+  "test_reachable": 10180,
+  "dataset": "vk",
+  "train_weeks": 10,
+  "limited_history": 5,
+  "history_nnz": 2500,
+  "feature_coverage": {
+    "content_16": 1.0,
+    "content_32": 1.0,
+    "content_64": 1.0,
+    "author": 1.0,
+    "duration": 1.0
+  },
+  "source_revision": "084a18386e149a454dd6dbe0123478e75c6b09ce",
+  "seed": 42,
+  "k": 10,
+  "alpha_grid": [
+    0.25,
+    0.5,
+    0.7,
+    0.9
+  ]
+}

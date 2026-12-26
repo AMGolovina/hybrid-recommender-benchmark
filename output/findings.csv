@@ -1,3 +1,0 @@
-finding,value,comment
-best_model,svd,Лучшая модель по NDCG@10
-best_hybrid_dim,16,Лучшая размерность эмбеддинга

@@ -1,9 +1,7 @@
-huggingface_hub
-polars
-pyarrow
-pandas
-numpy
-scipy
-scikit-learn
-matplotlib
-seaborn
+huggingface_hub==1.23.0
+pyarrow==21.0.0
+pandas==2.2.3
+numpy==2.3.5
+scipy==1.16.3
+scikit-learn==1.8.0
+matplotlib==3.10.8
